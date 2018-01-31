@@ -9,7 +9,7 @@ This is my first iteration, therefore I want to give impression how the project 
 ###Information about the tasks:
 <br>
 [Huboard](https://huboard.com/ayalaka/Artop/)<br>
-<br>
+[Issues](https://github.com/ayalaka/Artop/issues)<br>
 [gitter](https://gitter.im/jce-il/se18a#utm_source=notification&utm_medium=email&utm_campaign=unread-notifications)<br>
 
 ###Testing
