@@ -28,3 +28,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 ### Coding Convention
 
 ### Initial Architecture
+![Deployment Diagram](https://github.com/ayalaka/Artop/blob/master/INCEPTION.png)
+
+### Testing Strategy
+e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
