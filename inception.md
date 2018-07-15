@@ -13,9 +13,8 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | Dispersion staff | High | Work with Skype |
+| 1 | size of staff | High | Ask people when needed help |
 | 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | Low | Diversity will help us overcome problems |
 
 ## Development
 
