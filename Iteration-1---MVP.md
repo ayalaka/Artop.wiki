@@ -32,7 +32,7 @@ optional tests on the main tasks of this iteration:<br>
 
 ### screenshot of the huboard in the end of this iteration
 
-![https://github.com/ayalaka/Artop/blob/master/img/iteration1.png](screenshot)
+[screenshot after](https://github.com/ayalaka/Artop/blob/master/img/iteration1.png)
 
 ###conclusion of the iteration:
 There is a lot of work because I'm alone with that but It's find because no one is delaying me.
