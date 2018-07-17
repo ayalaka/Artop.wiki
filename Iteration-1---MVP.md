@@ -30,7 +30,9 @@ optional tests on the main tasks of this iteration:<br>
 **test:** press the button "print2" <br> 
 **expected result:** a new print page of the second form will be shown<br>  
 
+### screenshot of the huboard in the end of this iteration
 
+![https://github.com/ayalaka/Artop/blob/master/img/iteration1.png](screenshot)
 
 ###conclusion of the iteration:
 There is a lot of work because I'm alone with that but It's find because no one is delaying me.
