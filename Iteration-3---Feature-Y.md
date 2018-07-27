@@ -11,7 +11,7 @@
 [Issues](https://github.com/ayalaka/Artop/issues)<br>
 
 
-###Testing
+###Testing:
 optional tests on the main tasks of this iteration:<br>
 1.<br> 
 **test:** graphic designer press the "הוסף חדש" to add a new patient <br> 
@@ -39,11 +39,11 @@ a popup that ask if the user is sure to delete is opened and the user can delete
 a popup that ask if the user is sure to delete is opened and the user can delete the project details <br>
 
 
-###screenshot of the huboard in the end of this iteration
+###screenshot of the huboard in the end of this iteration:<br>
 ![screenshot after](https://github.com/ayalaka/Artop/blob/master/img/iteration3.png)
 
-###conclusion of the iteration:
+###conclusion of the iteration:<br>
 i have finished all of what the client asked me for.
 
-###Meeting and discussion summary, feedback of the customer:
+###Meeting and discussion summary, feedback of the customer:<br>
 I have met the client and she was very happy with the project. She said she will use it.
