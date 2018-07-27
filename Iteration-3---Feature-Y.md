@@ -6,7 +6,7 @@
 - A user will be able to delete a project's details in the projects' table.
 - A user will be able to delete a patient's details in the patients' table.
 
-###Information about the tasks:
+###Information about the tasks:<br>
 [Huboard](https://huboard.com/ayalaka/Artop/)<br>
 [Issues](https://github.com/ayalaka/Artop/issues)<br>
 
