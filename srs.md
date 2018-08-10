@@ -8,6 +8,6 @@ SRS- software requirements specifications
 ## Other / Non-functioanl Requirements
 none
 
-## Environmental Requirements include:
+## Environmental Requirements
 
 ## User Interface Prototype
