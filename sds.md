@@ -54,7 +54,6 @@ I check for a good database which will serve me in a best way:
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
 - [[user manual]]
-- [[SDS Review Summary]]
 
 ## UML Modeling
 
